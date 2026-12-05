@@ -5,7 +5,7 @@ Entry for the **Deck the Pixels** challenge on Devpost. Every image was made in 
 
 ![Sweater and holiday card](images/final/thumbnail.png)
 
-**Process video:** https://youtu.be/srl-eoM8ytA
+**Process video:** https://youtu.be/2O5yWD2HGhk
 
 ---
 

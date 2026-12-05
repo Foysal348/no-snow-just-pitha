@@ -5,6 +5,8 @@ Entry for the **Deck the Pixels** challenge on Devpost. Every image was made in 
 
 ![Sweater and holiday card](images/final/thumbnail.png)
 
+**Process video:** https://youtu.be/srl-eoM8ytA
+
 ---
 
 ## The idea
@@ -22,7 +24,7 @@ So instead of snowflakes and reindeer, I stitched the winter I love onto a holid
 | Sweater | Holiday card |
 |:---:|:---:|
 | <img src="images/final/sweater.png" width="380" alt="Ugly holiday sweater with a robot-run pitha machine"> | <img src="images/final/holiday-card.png" width="380" alt="Holiday card set in a misty Bangladeshi village"> |
-| A robot-run pitha machine: rice flour, date-palm jaggery and coconut go in, steaming bhapa pitha come out into a woven basket. Nakshi Kantha borders, rickshaw-art patches, pom-poms and bells. | A misty village morning: mustard field, thatched hut with string lights, lily pond, boat and ducks, migratory birds, a kantha on the line, a pitha stove and a painted rickshaw, framed in a red-and-green Nakshi Kantha border. |
+| A robot-run pitha machine: rice flour, date-palm jaggery and coconut go in, steaming bhapa pitha come out into a woven basket. Nakshi Kantha borders, rickshaw-art patches, pom-poms and bells. | A misty village morning: I stand in the center in the sweater, holding a plate of fresh pitha, while a woman fries more at a clay stove. Mustard field, thatched hut with string lights, lily pond, boat and ducks, migratory birds, a kantha on the line and a painted rickshaw, under a Nakshi Kantha-stitched title, framed in a red-and-green kantha border. |
 
 ---
 
@@ -33,14 +35,21 @@ All work lives in one Photoshop file where every generation is kept as a named l
 1. **Sweater.** Generated from a blank canvas as a studio flat-lay, then one targeted edit so the machine takes real ingredients in and puts pitha out.
 2. **Avatar.** A storybook version of myself created from my own photo, refined over four iterations for likeness.
 3. **Dressing the avatar.** A small copy of the sweater was placed on the canvas as a visual reference, and Nano Banana dressed the avatar in that exact design.
-4. **Card scene.** The dressed avatar was scaled down with Transform, and Nano Banana built the village around it.
-5. **Finishing.** Typography with the Type tool and a soft title band for legibility.
+4. **Card scene.** Nano Banana built the village around the dressed avatar, now standing in the center with a pitha plate.
+5. **Kantha title.** The title lettering was generated with Gemini on a separate white layer as embroidered Nakshi Kantha patches, isolated with Remove background and placed in the sky with numeric Transform, so the finished card was never regenerated.
+6. **Finishing.** The migrating birds were copied to their own layer and moved beside the title, and the subline "Warm Wishes from Bangladesh" is a live Type layer in kantha green.
 
-Photoshop tools used: AI Markup (Nano Banana), Transform, layer duplication, Marquee selection, Layer Masks, Shape tool, Type tool, Eyedropper.
+Photoshop tools used: AI Markup (Nano Banana), Remove background, Transform, layer duplication, Marquee selection, Layer Masks, Type tool, Eyedropper.
+
+| Title generated with Gemini in AI Markup | Before and after the title |
+|:---:|:---:|
+| <img src="images/process/ai-markup-gemini-title.jpg" width="420" alt="AI Markup panel with Gemini selected and the title prompt"> | <img src="images/process/title-before-after.jpg" width="420" alt="Card sky before and after the kantha title"> |
+
+![Final layers](images/process/photoshop-layers-final.jpg)
 
 ![Photoshop layer stack](images/process/photoshop-layers-full-stack.png)
 
-*Full layer stack (stitched from several screenshots because the Layers panel scrolls). A single unedited screenshot is in [images/process/photoshop-layers.png](images/process/photoshop-layers.png).*
+*First: the title, birds and text layers sitting on top of the untouched card. Second: the full earlier layer stack (stitched from several screenshots because the Layers panel scrolls). A single unedited screenshot is in [images/process/photoshop-layers.png](images/process/photoshop-layers.png).*
 
 ---
 
@@ -49,7 +58,7 @@ Photoshop tools used: AI Markup (Nano Banana), Transform, layer duplication, Mar
 ```
 images/
   final/      sweater.png, holiday-card.png, thumbnail.png
-  process/    Photoshop Layers panel screenshots
+  process/    Photoshop screenshots (Layers panel, AI Markup with Gemini, title before/after)
 docs/
   devpost-answers.md   full write-up, including the exact prompts used
 ```

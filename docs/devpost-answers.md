@@ -22,10 +22,10 @@ That is our holiday season. So instead of snowflakes and reindeer, I stitched th
 ## What it does
 **The sweater: a robot-run pitha factory.** Tiny robots operate a knitted machine. Rice flour, date-palm jaggery and coconut go into the hopper, and steaming bhapa pitha tumble out into a woven basket. Around it are Nakshi Kantha running-stitch borders, rickshaw-art patches, knitted pitha and folk motifs on the sleeves, and a generous excess of mismatched pom-poms and jingle bells. It is loud, crowded and playfully over the top, as an ugly sweater should be, but every motif is a tribute to home.
 
-**Me: the proud factory owner.** A storybook-style version of myself, created from my own photo, wearing the sweater with arms crossed.
+**Me: the proud pitha host.** A storybook-style version of myself, created from my own photo, wearing the sweater and holding out a plate of fresh pitha.
 
-**The card: a Bangladeshi winter morning.** A misty village with a golden mustard field, a thatched hut strung with holiday lights, a lily pond with a wooden boat and migratory ducks, a flock of birds in the sky, a Nakshi Kantha quilt drying on a line, a clay stove where pitha is being cooked, and a painted rickshaw rolling down the road. The whole card is framed in a red-and-green Nakshi Kantha border.
-*"Warm Wishes & Happy Holidays from Bangladesh."*
+**The card: a Bangladeshi winter morning.** I stand in the center of a misty village with a golden mustard field, a thatched hut strung with holiday lights, a lily pond with a wooden boat and migratory ducks, a flock of birds in the sky, a Nakshi Kantha quilt drying on a line, a woman frying pitha at a clay stove, and a painted rickshaw rolling down the road. Above it all, the title "No Snow, Just Pitha!" is embroidered in Nakshi Kantha stitches on cream fabric patches, and the whole card is framed in a red-and-green kantha border.
+*"Warm Wishes from Bangladesh."*
 
 ## How I built it
 Everything was made in **Adobe Photoshop on the web** with **Nano Banana (Gemini 3.1 / Nano Banana 2)** through AI Markup, inside one organized PSD where every generation is a named layer. On the free tier I had five generations a day, so I judged every result against a checklist before spending the next one.
@@ -33,13 +33,15 @@ Everything was made in **Adobe Photoshop on the web** with **Nano Banana (Gemini
 1. **Sweater** generated from a blank canvas, then one targeted edit to fix the machine's logic.
 2. **Avatar** created from my own photo over four iterations until the likeness was right.
 3. **Dressing the avatar**: I placed the sweater as a small reference on the canvas and asked Nano Banana to dress my avatar in that exact design.
-4. **Card scene**: I scaled my dressed avatar down with Transform, placed it at the bottom center, and had Nano Banana build the village around it.
-5. **Finishing**: typography with the Type tool and a soft title band for legibility.
+4. **Card scene**: Nano Banana built the village around my dressed avatar, standing in the center with a pitha plate.
+5. **Kantha title**: I generated the title lettering with Gemini on a separate white layer, isolated it with Remove background and placed it in the sky with numeric Transform, so the finished card was never regenerated.
+6. **Finishing**: the migrating birds were copied to their own layer and moved beside the title, and the subline is a live Type layer in kantha green.
 
 ## Challenges I ran into
 - **Logic matters, even in an ugly sweater.** My first machine fed pitha in and pushed pitha out. I redesigned it so the real ingredients go in. Now the sweater also teaches viewers what pitha is made of.
 - **Likeness.** My first cartoon did not look like me because my photo was tiny on the canvas. Enlarging it and describing my real features precisely fixed it.
 - **The arms versus the motif.** Crossed arms kept hiding the sweater's machine, and one attempt turned the sweater almost entirely green. Rewriting the prompt to shrink the motif, move it high on the chest and match the reference colors solved both.
+- **A title that respects the artwork.** Plain fonts looked flat against the hand-made scene, but regenerating the card to add lettering would have changed it. Generating the embroidered title on its own layer and compositing it kept the card untouched. Remove background also hid parts of the thin subline, so I set that line as live type instead, which guarantees the spelling.
 - **Protecting good work.** In one earlier version, an edit fixed the arms but erased the machine. Instead of regenerating, I used a Layer Mask to bring the machine back from the previous layer. That taught me to treat every generation as a layer, not a final answer.
 
 ## Accomplishments that I'm proud of
@@ -64,9 +66,9 @@ adobe-photoshop, nano-banana, gemini, generative-ai, photoshop-web, ai-markup, d
 
 Every image in this project was created in Adobe Photoshop on the web using Nano Banana.
 
-Nano Banana (Gemini 3.1 / Nano Banana 2), selected as the model in Photoshop's AI Markup: I used it to generate the knitted sweater from a blank canvas, edit the sweater's central machine, transform my own photo into a recognizable cartoon avatar, dress the avatar in my sweater using an on-canvas reference image, and generate the full Bangladeshi village card scene around my avatar.
+Nano Banana (Gemini 3.1 / Nano Banana 2), selected as the model in Photoshop's AI Markup: I used it to generate the knitted sweater from a blank canvas, edit the sweater's central machine, transform my own photo into a recognizable cartoon avatar, dress the avatar in my sweater using an on-canvas reference image, and generate the full Bangladeshi village card scene around my avatar, and generate the Nakshi Kantha-embroidered title lettering on a separate layer.
 
-Adobe Photoshop on the web: the workspace that holds the whole piece. Every generation is kept as a named layer in one PSD. I used Transform to scale my photo, the sweater reference and the dressed avatar; Layer Masks to merge parts of different generations; the Shape tool for a soft title band; and the Type tool for the greeting text.
+Adobe Photoshop on the web: the workspace that holds the whole piece. Every generation is kept as a named layer in one PSD. I used Transform to scale my photo, the sweater reference and the dressed avatar; Layer Masks to merge parts of different generations; Remove background to isolate the AI-generated kantha title; Marquee selection to move the birds onto their own layer; and the Type tool for the greeting text.
 
 ---------------------------------------------------------------
 ## Walk us through your sweater design (≈250 words)
@@ -92,9 +94,9 @@ Avatar. I placed my own photo in the PSD and asked Nano Banana to turn me into a
 
 Dressing the avatar. I duplicated the final sweater layer, scaled the copy into a small reference in the corner, and prompted: "Dress the man in the knitted ugly holiday sweater shown in the small reference image... Match the reference colors and layout exactly... place a SMALL compact motif... high on the upper chest... Keep his face exactly unchanged." My first attempt hid the machine behind the crossed arms and turned the sweater mostly green, so I rejected it and rewrote the prompt to fix both.
 
-Card scene. I scaled the dressed avatar down to the bottom center with Transform, then prompted: "Fill the entire canvas with a cozy Bangladeshi village winter morning... a bright yellow mustard flower field, a small thatched mud hut, a pond with pink water lilies... a flock of migratory birds... a small clay stove with steaming pitha... a small colorful rickshaw... warm holiday string lights... No snow... red and green Nakshi Kantha running-stitch border... a large clear misty sky area at the top for a title."
+Card scene. Nano Banana built a cozy Bangladeshi village winter morning around my dressed avatar: a mustard field, a thatched hut with string lights, a lily pond, migratory birds, a woman frying pitha at a clay stove, a painted rickshaw and a red-and-green Nakshi Kantha border. No snow, and a clear misty sky at the top for the title. I stand in the center holding a plate of pitha.
 
-Finishing. With the Type tool I set "NO SNOW. JUST PITHA!" in red and "Warm Wishes & Happy Holidays from Bangladesh" in a green sampled from the sweater, both in Source Sans Pro Black. A soft, semi-transparent rectangle behind them keeps the text crisp against the misty sky.
+Title. Instead of a plain font, I generated the lettering with Gemini on a separate white layer: "chunky rounded letters that look embroidered in Nakshi Kantha running-stitch, deep red and leaf green thread on cream fabric patches... a few mustard-yellow stitched flowers and one tiny steaming pitha cake. Spell every word exactly as written." Remove background isolated the letters, and numeric Transform placed them in the sky above my head, so the finished card was never regenerated. The birds that the title covered were copied to their own layer and moved beside it. The subline "Warm Wishes from Bangladesh" is a live Type layer in Nunito ExtraBold, kantha green to pair with the red title, with a cream offset copy for a stitched highlight.
 
 ---------------------------------------------------------------
 ## What would you use Nano Banana in Photoshop for next?
